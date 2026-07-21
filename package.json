@@ -1,0 +1,13 @@
+{
+  "name": "desktop-pet-windows",
+  "version": "1.0.0",
+  "description": "A pet that lives on your Windows desktop and runs to wherever you click",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "electron": "^31.0.0",
+    "uiohook-napi": "^1.5.4"
+  }
+}
